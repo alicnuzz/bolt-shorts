@@ -1,0 +1,120 @@
+{
+ "id": "34-myth-drain-battery-to-zero",
+ "title": "MYTH: Let Your Battery Die Before Charging 🔋 #shorts",
+ "desc": "Should you drain your phone to zero before charging? Not anymore. Here's what's actually best.",
+ "tags": [
+  "phone battery",
+  "charging",
+  "phone tips",
+  "myth busting",
+  "did you know"
+ ],
+ "emph": [
+  "zero",
+  "stress",
+  "20",
+  "80"
+ ],
+ "question": "💬 Do you wait until 0% to charge? Comment YES or NO 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "battery20",
+   "terrain": "city",
+   "time": "day",
+   "text": "Still waiting until zero percent to charge your phone? Stop.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "city",
+   "time": "day",
+   "text": "That rule was for old batteries. Modern lithium batteries hate going empty.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "battery20",
+   "terrain": "city",
+   "time": "day",
+   "text": "Deep drains stress the battery and wear it out faster.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.3
+  },
+  {
+   "bg": "scene",
+   "landmark": "battery80",
+   "terrain": "city",
+   "time": "day",
+   "text": "Best zone: charge whenever, and keep it between twenty and eighty percent.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Do you wait until zero to charge? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}

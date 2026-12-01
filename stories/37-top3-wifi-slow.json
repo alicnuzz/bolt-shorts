@@ -1,0 +1,119 @@
+{
+ "id": "37-top3-wifi-slow",
+ "title": "Top 3 Reasons Your Wi-Fi Is Slow 📶 #shorts",
+ "desc": "Slow Wi-Fi at home? Check these three things before you call your provider.",
+ "tags": [
+  "wifi",
+  "internet",
+  "router",
+  "tech tips",
+  "did you know"
+ ],
+ "emph": [
+  "floor",
+  "microwave",
+  "devices"
+ ],
+ "question": "💬 Where is your router right now? Tell us 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "tower_weak",
+   "terrain": "city",
+   "time": "day",
+   "text": "Slow Wi-Fi? Check these three things first.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "shrug",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "num3",
+   "terrain": "city",
+   "time": "day",
+   "text": "Number three: too many devices using it at the same time.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "num2",
+   "terrain": "city",
+   "time": "day",
+   "text": "Number two: a microwave nearby can disturb Wi-Fi while it's running.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "num1",
+   "terrain": "city",
+   "time": "day",
+   "text": "Number one: router hidden on the floor or in a cabinet. Put it high and in the open.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.5
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Is your router hidden somewhere? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}

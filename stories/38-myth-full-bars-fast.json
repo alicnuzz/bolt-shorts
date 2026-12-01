@@ -1,0 +1,119 @@
+{
+ "id": "38-myth-full-bars-fast",
+ "title": "MYTH: Full Bars Means Fast Internet 📶 #shorts",
+ "desc": "Five bars but the internet still crawls? Here's what those bars really measure.",
+ "tags": [
+  "phone tips",
+  "mobile data",
+  "signal",
+  "myth busting",
+  "did you know"
+ ],
+ "emph": [
+  "bars",
+  "signal",
+  "crowded"
+ ],
+ "question": "💬 Ever had full bars and no internet? Comment YES or NO 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "tower_full",
+   "terrain": "city",
+   "time": "day",
+   "text": "Full bars, but your internet is still slow? Here's why.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "shrug",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "city",
+   "time": "day",
+   "text": "Bars only show signal strength. They don't show speed.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "tower_full",
+   "terrain": "city",
+   "time": "day",
+   "text": "If thousands of people use the same tower, like at a stadium, everyone slows down.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.5
+  },
+  {
+   "bg": "scene",
+   "landmark": "fact",
+   "terrain": "city",
+   "time": "day",
+   "text": "So one bar on a quiet tower can beat full bars on a crowded one.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Ever had full bars and no internet? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}

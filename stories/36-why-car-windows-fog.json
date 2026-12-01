@@ -1,0 +1,120 @@
+{
+ "id": "36-why-car-windows-fog",
+ "title": "Why Your Car Windows Fog Up in Winter 🚗❄️ #shorts",
+ "desc": "Foggy windshield every winter morning? Here's why it happens and the fastest way to clear it.",
+ "tags": [
+  "cars",
+  "winter driving",
+  "driving tips",
+  "car hacks",
+  "did you know"
+ ],
+ "emph": [
+  "breath",
+  "cold",
+  "AC",
+  "fresh"
+ ],
+ "question": "💬 Do your car windows fog up every morning? Comment YES or NO 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "snowcar_off",
+   "terrain": "snow",
+   "time": "day",
+   "text": "Car windows fogging up every cold morning? Here's the fast fix.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "thermo_cold",
+   "terrain": "snow",
+   "time": "day",
+   "text": "Your warm, wet breath hits the cold glass and turns into tiny water drops.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "snow",
+   "time": "day",
+   "text": "Recirculation mode makes it worse. It keeps all that wet air inside.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.3
+  },
+  {
+   "bg": "scene",
+   "landmark": "thermo_warm",
+   "terrain": "snow",
+   "time": "day",
+   "text": "Turn on the AC with fresh outside air. The AC dries the air, and the fog disappears fast.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "snow",
+   "time": "day",
+   "text": "Do your windows fog up every morning? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}
