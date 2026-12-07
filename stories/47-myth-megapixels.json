@@ -1,0 +1,120 @@
+{
+ "id": "47-myth-megapixels",
+ "title": "Phone Myth #4: More Megapixels Means Better Photos 📸 #shorts",
+ "desc": "A bigger megapixel number doesn't mean a better camera. Here's what actually matters.",
+ "tags": [
+  "phone myths",
+  "camera",
+  "megapixels",
+  "phone camera",
+  "phone tips",
+  "did you know"
+ ],
+ "emph": [
+  "megapixels",
+  "sensor",
+  "light"
+ ],
+ "question": "💬 Do you check megapixels before buying a phone? Comment YES or NO 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "phone",
+   "terrain": "city",
+   "time": "day",
+   "text": "Two hundred megapixels means the best camera? Not really.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "shrug",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "city",
+   "time": "day",
+   "text": "Megapixels only tell how many dots are in the photo, not how good they look.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "sunrays",
+   "terrain": "city",
+   "time": "day",
+   "text": "What matters more is the sensor size and how much light it catches.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.4
+  },
+  {
+   "bg": "scene",
+   "landmark": "fact",
+   "terrain": "city",
+   "time": "day",
+   "text": "And the phone's software that cleans up the photo. That's why a twelve megapixel camera can win.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Do you check megapixels before buying? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}

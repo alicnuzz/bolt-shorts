@@ -1,0 +1,120 @@
+{
+ "id": "49-myth-using-while-charging",
+ "title": "Phone Myth #5: Never Use Your Phone While Charging ⚡ #shorts",
+ "desc": "Is it dangerous to use your phone while it charges? Here's the real risk.",
+ "tags": [
+  "phone myths",
+  "charging",
+  "phone battery",
+  "safety",
+  "phone tips",
+  "did you know"
+ ],
+ "emph": [
+  "charging",
+  "cheap",
+  "heat"
+ ],
+ "question": "💬 Do you use your phone while it charges? Comment YES or NO 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "battery80",
+   "terrain": "city",
+   "time": "day",
+   "text": "Using your phone while it charges is dangerous? Mostly a myth.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "shrug",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "city",
+   "time": "day",
+   "text": "With the original or a certified charger, it's safe to scroll, text and call.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "phone_hot",
+   "terrain": "city",
+   "time": "day",
+   "text": "The real danger is cheap, uncertified chargers and too much heat.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.4
+  },
+  {
+   "bg": "scene",
+   "landmark": "fact",
+   "terrain": "city",
+   "time": "day",
+   "text": "Heavy gaming while charging under a blanket? That's when it gets too hot.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Do you use your phone while charging? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}
