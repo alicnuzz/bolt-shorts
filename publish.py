@@ -45,7 +45,7 @@ def pick_story(slot):
         print("schedule.json: story not found:", sid)
     later = {v for k, v in plan.items() if k > f"{today.isoformat()} {slot}"}
     try:                                    # no plan for this slot: newest story that is not on the channel yet
-        done = bot.recent_titles(50)
+        done = bot.recent_titles(500)
         for f in reversed(files):
             sid = os.path.basename(f)[:-5]
             if sid in later:

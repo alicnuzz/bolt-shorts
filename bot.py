@@ -122,8 +122,14 @@ def recent_titles(n=50):
     yt = yt_client()
     ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
     up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-    items = yt.playlistItems().list(part="snippet", playlistId=up, maxResults=min(n, 50)).execute().get("items", [])
-    return {it["snippet"]["title"].strip() for it in items}
+    titles, token = set(), None
+    while len(titles) < n:                       # page through uploads (50 per page)
+        r = yt.playlistItems().list(part="snippet", playlistId=up, maxResults=50, pageToken=token).execute()
+        titles |= {it["snippet"]["title"].strip() for it in r.get("items", [])}
+        token = r.get("nextPageToken")
+        if not token:
+            break
+    return titles
 
 
 def post_comment(video_id, text):
