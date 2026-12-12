@@ -45,7 +45,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11", cache: pip }
-      - run: brew install ffmpeg
+      - name: ffmpeg (bundled, no brew - Intel Macs have no brew bottles)
+        run: |
+          pip install imageio-ffmpeg
+          mkdir -p "$HOME/bin"
+          ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg"
+          cp ffprobe_shim.sh "$HOME/bin/ffprobe" && chmod +x "$HOME/bin/ffprobe"
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+          "$HOME/bin/ffmpeg" -version | head -1
       - run: pip install -r requirements.txt
       - name: Run slot (retry)
         run: python publish.py slot "$SLOT"
