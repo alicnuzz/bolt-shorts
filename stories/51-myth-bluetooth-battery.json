@@ -1,0 +1,120 @@
+{
+ "id": "51-myth-bluetooth-battery",
+ "title": "Phone Myth #6: Bluetooth Drains Your Battery 🔵 #shorts",
+ "desc": "Do you turn off Bluetooth to save battery? Here's how much it really uses.",
+ "tags": [
+  "phone myths",
+  "bluetooth",
+  "phone battery",
+  "battery tips",
+  "phone tips",
+  "did you know"
+ ],
+ "emph": [
+  "bluetooth",
+  "tiny",
+  "screen"
+ ],
+ "question": "💬 Do you turn off Bluetooth to save battery? Comment YES or NO 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "battery20",
+   "terrain": "city",
+   "time": "day",
+   "text": "Turning off Bluetooth saves a lot of battery? Not anymore.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "shrug",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "city",
+   "time": "day",
+   "text": "Modern Bluetooth is built to sip power. Leaving it on uses very little.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "brightness",
+   "terrain": "city",
+   "time": "day",
+   "text": "Your screen and weak signal use far more battery than Bluetooth ever will.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.4
+  },
+  {
+   "bg": "scene",
+   "landmark": "fact",
+   "terrain": "city",
+   "time": "day",
+   "text": "Want real savings? Lower brightness. Bluetooth can stay on.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Do you turn off Bluetooth? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}

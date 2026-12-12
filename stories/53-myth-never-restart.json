@@ -1,0 +1,120 @@
+{
+ "id": "53-myth-never-restart",
+ "title": "Phone Myth #7: You Never Need to Restart Your Phone 🔄 #shorts",
+ "desc": "Modern phones still benefit from a restart. Here's why it fixes so many problems.",
+ "tags": [
+  "phone myths",
+  "restart",
+  "phone tips",
+  "slow phone",
+  "phone tips",
+  "did you know"
+ ],
+ "emph": [
+  "restart",
+  "memory",
+  "glitches"
+ ],
+ "question": "💬 When did you last restart your phone? Tell us 👇",
+ "scenes": [
+  {
+   "bg": "scene",
+   "landmark": "phone",
+   "terrain": "city",
+   "time": "day",
+   "text": "Never restarting your phone? That might be why it's acting weird.",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "shocked",
+     "pose": "shrug",
+     "talk": true
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.05
+  },
+  {
+   "bg": "scene",
+   "landmark": "myth",
+   "terrain": "city",
+   "time": "day",
+   "text": "Phones run for weeks, but small errors and stuck apps pile up in memory.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "phone_hot",
+   "terrain": "city",
+   "time": "day",
+   "text": "That can mean lag, battery drain and apps that freeze.",
+   "chars": [
+    {
+     "outfit": "kid",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "shocked",
+     "pose": "panic",
+     "talk": false
+    }
+   ],
+   "near": false,
+   "ding": true,
+   "ding_at": 0.3
+  },
+  {
+   "bg": "scene",
+   "landmark": "fact",
+   "terrain": "city",
+   "time": "day",
+   "text": "A quick restart clears it all. Try it once a week.",
+   "chars": [
+    {
+     "outfit": "engineer",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 0.9,
+     "expr": "happy",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "near": false
+  },
+  {
+   "bg": "scene",
+   "landmark": "yesno",
+   "terrain": "city",
+   "time": "day",
+   "text": "Did you restart your phone this week? Comment YES or NO!",
+   "chars": [
+    {
+     "outfit": "bolt",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 0.95,
+     "expr": "happy",
+     "pose": "wave",
+     "talk": true
+    }
+   ],
+   "near": false
+  }
+ ]
+}
